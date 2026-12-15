@@ -1,0 +1,15 @@
+! Title: Reddit Filters
+! Homepage: https://github.com/decipherd/ubo-filters
+
+! Hide search answer preview section from reddit search
+reddit.com##.search-answers-preview-section
+reddit.com##search-telemetry-tracker:has(> .search-answers-preview-section) + hr
+
+! Hide "Need a more specific answer?" from reddit search
+reddit.com##section[data-testid="contributor-inspiration-prompt"]
+reddit.com##section[data-testid="contributor-inspiration-prompt"] + hr.list-divider-line
+
+! Hide "People also search for" from reddit search
+reddit.com##div.px-md.pt-sm:has-text(People also search for)
+reddit.com##div:has(> [data-testid="search-sdui-query-suggestion-wrapper"])
+reddit.com##search-telemetry-tracker:has([data-testid="search-sdui-query-suggestion-wrapper"]) + hr.list-divider-line
