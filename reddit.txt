@@ -16,3 +16,6 @@ reddit.com##section[data-testid="contributor-inspiration-prompt"] + hr.list-divi
 reddit.com##div.px-md.pt-sm:has-text(People also search for)
 reddit.com##div:has(> [data-testid="search-sdui-query-suggestion-wrapper"])
 reddit.com##search-telemetry-tracker:has([data-testid="search-sdui-query-suggestion-wrapper"]) + hr.list-divider-line
+
+! Hide "Suggested communities"
+! reddit.com##in-feed-community-recommendations
