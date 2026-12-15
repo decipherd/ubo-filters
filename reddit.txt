@@ -18,4 +18,4 @@ reddit.com##div:has(> [data-testid="search-sdui-query-suggestion-wrapper"])
 reddit.com##search-telemetry-tracker:has([data-testid="search-sdui-query-suggestion-wrapper"]) + hr.list-divider-line
 
 ! Hide "Suggested communities"
-! reddit.com##in-feed-community-recommendations
+reddit.com##in-feed-community-recommendations
