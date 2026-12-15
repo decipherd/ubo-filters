@@ -1,6 +1,9 @@
 ! Title: Reddit Filters
 ! Homepage: https://github.com/decipherd/ubo-filters
 
+! Hide ask button from search tab
+reddit.com##a#search-results-page-tab-ai_search
+
 ! Hide search answer preview section from reddit search
 reddit.com##.search-answers-preview-section
 reddit.com##search-telemetry-tracker:has(> .search-answers-preview-section) + hr
