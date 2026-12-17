@@ -19,3 +19,10 @@ reddit.com##search-telemetry-tracker:has([data-testid="search-sdui-query-suggest
 
 ! Hide "Suggested communities"
 reddit.com##in-feed-community-recommendations
+
+! User Menu Cleanup
+www.reddit.com##li:has(> a[href="/earn"])
+www.reddit.com##li:has(> a[href="/premium"])
+reddit.com##li:has(> a[href^="https://ads.reddit.com/register"])
+reddit.com##li:has(> a[href^="/reddit-pro"])
+reddit.com##ul:has(> faceplate-tracker a[href^="https://ads.reddit.com/register"]):has(> faceplate-tracker a[href^="/reddit-pro"]) + hr
