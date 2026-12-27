@@ -26,3 +26,9 @@ www.reddit.com##li:has(> a[href="/premium"])
 reddit.com##li:has(> a[href^="https://ads.reddit.com/register"])
 reddit.com##li:has(> a[href^="/reddit-pro"])
 reddit.com##ul:has(> faceplate-tracker a[href^="https://ads.reddit.com/register"]):has(> faceplate-tracker a[href^="/reddit-pro"]) + hr
+
+! Hide "People also ask about" (Reddit Answers), mobile web
+www.reddit.com###answers-suggested-queries-mosaic
+
+! Hide related posts below comments, mobile web
+www.reddit.com##div[id^="t3_"][id$="_related"]
