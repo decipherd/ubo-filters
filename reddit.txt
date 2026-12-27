@@ -32,3 +32,6 @@ www.reddit.com###answers-suggested-queries-mosaic
 
 ! Hide related posts below comments, mobile web
 www.reddit.com##div[id^="t3_"][id$="_related"]
+
+! Hide "Suggested videos" overlay on the video player
+www.reddit.com##.recommendation-overlay
